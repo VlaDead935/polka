@@ -1,0 +1,42 @@
+/* Шапка */
+.header {
+  background: #fff;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* Навигация внутри шапки (по умолчанию скрыта) */
+.header nav {
+  display: none;
+  gap: 24px;
+}
+
+/* Нижняя навигация (для мобилок) */
+.mobile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  z-index: 100;
+}
+
+/* Для экранов от 768px (ПК и планшеты) */
+@media (min-width: 768px) {
+  /* Показываем меню в шапке */
+  .header nav {
+    display: flex;
+  }
+
+  /* Прячем нижнее меню */
+  .mobile-nav {
+    display: none;
+  }
+}
